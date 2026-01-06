@@ -1,0 +1,131 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Master page with full-page background */
+.master-page {
+  background-image: url("../assets/one.jpg"); /* path to your image */
+  background-size: cover;        /* cover entire viewport */
+  background-position: center;   /* center image */
+  background-repeat: no-repeat;
+  height: 100vh;                 /* full viewport height */
+  width: 100vw;                  /* full viewport width */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Links at the top */
+.links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.4); /* semi-transparent bar */
+  position: fixed;       /* stays at top */
+  top: 0;
+  width: 100%;
+  z-index: 10;
+}
+
+.links a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+.links a:hover {
+  color: #ffcc00;
+}
+
+/* Centered content/message */
+.center-text {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  text-shadow: 2px 2px 5px black; /* improve readability */
+}
+
+h1 {
+  font-size: 3rem;
+}
+/* Home Page */
+/* Home Page (No Background Image) */
+.home-page {
+  min-height: 100vh;
+  width:100vw;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Hero Section */
+.hero {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+.hero h1 span {
+  color: #ffcc00;
+}
+
+.hero p {
+  font-size: 1.3rem;
+  max-width: 600px;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+/* About Page */
+.about-page {
+  min-height: 100vh;
+  width: 100vw;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  flex-direction: column;
+}
+
+/* About Content */
+.about-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  text-align: center;
+  color: white;
+}
+
+.about-container h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+.about-container p {
+  max-width: 700px;
+  font-size: 1.2rem;
+  line-height: 1.7;
+  opacity: 0.9;
+  margin-bottom: 15px;
+}
